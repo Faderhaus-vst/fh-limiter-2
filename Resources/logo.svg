@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <!-- PB-Logo-Muster: dunkle Kachel, Symbol als Strich in der Farbe des Plugins (Strich 12, runde Enden) -->
+  <rect x="4" y="4" width="248" height="248" rx="56" fill="#111111"/>
+  <rect x="4.5" y="4.5" width="247" height="247" rx="55.5" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+  <g fill="none" stroke="#ff4d6d" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Limiter 2: Decke, darunter dichte Wellenform, oben die Absenkung als Bogen -->
+    <path d="M52 92 H204"/>
+    <path d="M60 200 V128 M84 200 V112 M108 200 V104 M132 200 V112 M156 200 V104 M180 200 V120"/>
+    <path d="M60 60 Q128 82 196 60"/>
+  </g>
+</svg>
